@@ -1,0 +1,10 @@
+## Interface: 16001
+## Interface-Forever: 16001
+## Title: FishingPopUp
+## Notes: A lightweight quality-of-life fishing addon built for WoW Forever
+## Version: 1.0.1
+## SavedVariables: FishingPopUpDB
+## IconTexture: Interface\Icons\inv_fishingpole_03
+
+FishingPopUp.lua
+FishingPopUpUI.lua
