@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="352" height="430" alt="preview" src="https://github.com/user-attachments/assets/185e3602-89cc-444a-8aad-952e2178546d" />
+</p>
+
 # FishingPopUp
 
 **FishingPopUp** is a lightweight quality-of-life fishing addon built for **WoW Forever** (with broad Classic, TBC, WotLK, and modern client compatibility). Equip a fishing pole to unlock double right-click casting over open water alongside a dark-glass **Fishing Hub** popup for managing poles, lures, and `+Fishing` gear.
@@ -10,7 +14,7 @@
 
 * **Equipped Pole Card:** Displays your equipped pole's icon, quality-colored name, current Fishing skill (including bonuses), and a live lure countdown timer.
 
-* **Lure Catalog & Auto-Scan:** Shows standard vendor, crafted, and drop lures with bag counts and `+skill` badges, graying out missing ones. Automatically scans your bags for any custom server lures.
+* **Lure Catalog & Auto-Scan:** Shows standard vendor, crafted, and drop lures with bag counts
 
 * **Easy Lure Application:**
 
@@ -19,5 +23,3 @@
   * **One-click:** Right-click any owned lure to apply it directly to your pole.
 
 * **Extravaganza & Quest Gear Tracker:** Tracks Stranglethorn/Booty Bay Extravaganza and quest/bonus `+Fishing` items across your bags, bank (`BK`), equipped slots (`EQ`), and permanent pole enchants (`ON`). Click owned items to equip, apply, or drink them out of combat.
-
-* **Expansion-Aware & Interactive:** Filters item catalogs to match your client expansion (always showing items you own), supports **Shift-click** chat linking, and includes a clickable **Double Right-Click over usable water** `ON` / `OFF` toggle bar in 
